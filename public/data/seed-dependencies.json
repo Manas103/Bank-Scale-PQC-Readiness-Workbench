@@ -1,0 +1,2794 @@
+[
+  {
+    "id": "dep-001",
+    "sourceId": "pg-001",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "SWIFT gpi Gateway TLS depends on hsm-001"
+  },
+  {
+    "id": "dep-002",
+    "sourceId": "pg-001",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "SWIFT gpi Gateway TLS depends on pki-001"
+  },
+  {
+    "id": "dep-003",
+    "sourceId": "pg-002",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "FedNow Instant Payment Connector depends on hsm-001"
+  },
+  {
+    "id": "dep-004",
+    "sourceId": "pg-002",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "FedNow Instant Payment Connector depends on pki-002"
+  },
+  {
+    "id": "dep-005",
+    "sourceId": "pg-002",
+    "targetId": "ib-006",
+    "type": "network",
+    "strength": "soft",
+    "description": "FedNow Instant Payment Connector depends on ib-006"
+  },
+  {
+    "id": "dep-006",
+    "sourceId": "pg-003",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Visa Direct Payment Gateway depends on hsm-001"
+  },
+  {
+    "id": "dep-007",
+    "sourceId": "pg-003",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Visa Direct Payment Gateway depends on pki-004"
+  },
+  {
+    "id": "dep-008",
+    "sourceId": "pg-003",
+    "targetId": "card-001",
+    "type": "network",
+    "strength": "soft",
+    "description": "Visa Direct Payment Gateway depends on card-001"
+  },
+  {
+    "id": "dep-009",
+    "sourceId": "pg-004",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Mastercard Send Integration depends on hsm-001"
+  },
+  {
+    "id": "dep-010",
+    "sourceId": "pg-004",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Mastercard Send Integration depends on pki-004"
+  },
+  {
+    "id": "dep-011",
+    "sourceId": "pg-004",
+    "targetId": "card-001",
+    "type": "network",
+    "strength": "soft",
+    "description": "Mastercard Send Integration depends on card-001"
+  },
+  {
+    "id": "dep-012",
+    "sourceId": "pg-005",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ACH Batch Processing Engine depends on hsm-001"
+  },
+  {
+    "id": "dep-013",
+    "sourceId": "pg-005",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ACH Batch Processing Engine depends on pki-002"
+  },
+  {
+    "id": "dep-014",
+    "sourceId": "pg-005",
+    "targetId": "cb-001",
+    "type": "data",
+    "strength": "soft",
+    "description": "ACH Batch Processing Engine depends on cb-001"
+  },
+  {
+    "id": "dep-015",
+    "sourceId": "pg-006",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "SEPA Payment Gateway depends on hsm-001"
+  },
+  {
+    "id": "dep-016",
+    "sourceId": "pg-006",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "SEPA Payment Gateway depends on pki-002"
+  },
+  {
+    "id": "dep-017",
+    "sourceId": "pg-006",
+    "targetId": "ib-009",
+    "type": "network",
+    "strength": "soft",
+    "description": "SEPA Payment Gateway depends on ib-009"
+  },
+  {
+    "id": "dep-018",
+    "sourceId": "pg-007",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "RTP Network Hub depends on hsm-001"
+  },
+  {
+    "id": "dep-019",
+    "sourceId": "pg-007",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "RTP Network Hub depends on pki-002"
+  },
+  {
+    "id": "dep-020",
+    "sourceId": "pg-008",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Cross-Border FX Settlement depends on hsm-001"
+  },
+  {
+    "id": "dep-021",
+    "sourceId": "pg-008",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Cross-Border FX Settlement depends on pki-001"
+  },
+  {
+    "id": "dep-022",
+    "sourceId": "pg-008",
+    "targetId": "ib-008",
+    "type": "network",
+    "strength": "soft",
+    "description": "Cross-Border FX Settlement depends on ib-008"
+  },
+  {
+    "id": "dep-023",
+    "sourceId": "pg-009",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Zelle P2P Payment Hub depends on hsm-001"
+  },
+  {
+    "id": "dep-024",
+    "sourceId": "pg-009",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Zelle P2P Payment Hub depends on pki-004"
+  },
+  {
+    "id": "dep-025",
+    "sourceId": "pg-009",
+    "targetId": "auth-001",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Zelle P2P Payment Hub depends on auth-001"
+  },
+  {
+    "id": "dep-026",
+    "sourceId": "pg-010",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Domestic Wire Transfer Gateway depends on hsm-001"
+  },
+  {
+    "id": "dep-027",
+    "sourceId": "pg-010",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Domestic Wire Transfer Gateway depends on pki-002"
+  },
+  {
+    "id": "dep-028",
+    "sourceId": "pg-010",
+    "targetId": "ib-006",
+    "type": "network",
+    "strength": "soft",
+    "description": "Domestic Wire Transfer Gateway depends on ib-006"
+  },
+  {
+    "id": "dep-029",
+    "sourceId": "pg-010",
+    "targetId": "cb-005",
+    "type": "data",
+    "strength": "soft",
+    "description": "Domestic Wire Transfer Gateway depends on cb-005"
+  },
+  {
+    "id": "dep-030",
+    "sourceId": "pg-011",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Bulk Payment Processor depends on hsm-001"
+  },
+  {
+    "id": "dep-031",
+    "sourceId": "pg-011",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Bulk Payment Processor depends on pki-005"
+  },
+  {
+    "id": "dep-032",
+    "sourceId": "pg-011",
+    "targetId": "cb-001",
+    "type": "data",
+    "strength": "soft",
+    "description": "Bulk Payment Processor depends on cb-001"
+  },
+  {
+    "id": "dep-033",
+    "sourceId": "pg-012",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ISO 20022 Message Gateway depends on hsm-001"
+  },
+  {
+    "id": "dep-034",
+    "sourceId": "pg-012",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ISO 20022 Message Gateway depends on pki-001"
+  },
+  {
+    "id": "dep-035",
+    "sourceId": "pg-012",
+    "targetId": "ib-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "ISO 20022 Message Gateway depends on ib-003"
+  },
+  {
+    "id": "dep-036",
+    "sourceId": "atm-001",
+    "targetId": "hsm-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Fleet Controller depends on hsm-002"
+  },
+  {
+    "id": "dep-037",
+    "sourceId": "atm-001",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Fleet Controller depends on pki-005"
+  },
+  {
+    "id": "dep-038",
+    "sourceId": "atm-001",
+    "targetId": "cs-002",
+    "type": "network",
+    "strength": "soft",
+    "description": "ATM Fleet Controller depends on cs-002"
+  },
+  {
+    "id": "dep-039",
+    "sourceId": "atm-002",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM OS Image Signing depends on hsm-004"
+  },
+  {
+    "id": "dep-040",
+    "sourceId": "atm-002",
+    "targetId": "pki-006",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM OS Image Signing depends on pki-006"
+  },
+  {
+    "id": "dep-041",
+    "sourceId": "atm-002",
+    "targetId": "cs-002",
+    "type": "network",
+    "strength": "soft",
+    "description": "ATM OS Image Signing depends on cs-002"
+  },
+  {
+    "id": "dep-042",
+    "sourceId": "atm-003",
+    "targetId": "hsm-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM-to-Host TLS Channel depends on hsm-002"
+  },
+  {
+    "id": "dep-043",
+    "sourceId": "atm-003",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM-to-Host TLS Channel depends on pki-005"
+  },
+  {
+    "id": "dep-044",
+    "sourceId": "atm-004",
+    "targetId": "hsm-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM PIN Verification Module depends on hsm-002"
+  },
+  {
+    "id": "dep-045",
+    "sourceId": "atm-004",
+    "targetId": "km-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM PIN Verification Module depends on km-004"
+  },
+  {
+    "id": "dep-046",
+    "sourceId": "atm-005",
+    "targetId": "hsm-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Cash Dispense Authorization depends on hsm-002"
+  },
+  {
+    "id": "dep-047",
+    "sourceId": "atm-005",
+    "targetId": "atm-004",
+    "type": "network",
+    "strength": "soft",
+    "description": "ATM Cash Dispense Authorization depends on atm-004"
+  },
+  {
+    "id": "dep-048",
+    "sourceId": "atm-005",
+    "targetId": "atm-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "ATM Cash Dispense Authorization depends on atm-003"
+  },
+  {
+    "id": "dep-049",
+    "sourceId": "atm-006",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "NCR Fleet Management Console depends on pki-005"
+  },
+  {
+    "id": "dep-050",
+    "sourceId": "atm-006",
+    "targetId": "auth-002",
+    "type": "auth",
+    "strength": "hard",
+    "description": "NCR Fleet Management Console depends on auth-002"
+  },
+  {
+    "id": "dep-051",
+    "sourceId": "atm-007",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Diebold Nixdorf Fleet Manager depends on pki-005"
+  },
+  {
+    "id": "dep-052",
+    "sourceId": "atm-007",
+    "targetId": "auth-002",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Diebold Nixdorf Fleet Manager depends on auth-002"
+  },
+  {
+    "id": "dep-053",
+    "sourceId": "atm-008",
+    "targetId": "hsm-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Key Loading System depends on hsm-002"
+  },
+  {
+    "id": "dep-054",
+    "sourceId": "atm-008",
+    "targetId": "km-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Key Loading System depends on km-004"
+  },
+  {
+    "id": "dep-055",
+    "sourceId": "atm-008",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Key Loading System depends on km-001"
+  },
+  {
+    "id": "dep-056",
+    "sourceId": "atm-009",
+    "targetId": "hsm-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Remote Key Injection depends on hsm-002"
+  },
+  {
+    "id": "dep-057",
+    "sourceId": "atm-009",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Remote Key Injection depends on km-001"
+  },
+  {
+    "id": "dep-058",
+    "sourceId": "atm-009",
+    "targetId": "atm-008",
+    "type": "network",
+    "strength": "soft",
+    "description": "ATM Remote Key Injection depends on atm-008"
+  },
+  {
+    "id": "dep-059",
+    "sourceId": "atm-010",
+    "targetId": "hsm-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM EMV Transaction Module depends on hsm-002"
+  },
+  {
+    "id": "dep-060",
+    "sourceId": "atm-010",
+    "targetId": "card-002",
+    "type": "network",
+    "strength": "soft",
+    "description": "ATM EMV Transaction Module depends on card-002"
+  },
+  {
+    "id": "dep-061",
+    "sourceId": "atm-010",
+    "targetId": "km-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM EMV Transaction Module depends on km-004"
+  },
+  {
+    "id": "dep-062",
+    "sourceId": "atm-011",
+    "targetId": "hsm-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Contactless Reader Module depends on hsm-002"
+  },
+  {
+    "id": "dep-063",
+    "sourceId": "atm-011",
+    "targetId": "card-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "ATM Contactless Reader Module depends on card-003"
+  },
+  {
+    "id": "dep-064",
+    "sourceId": "atm-012",
+    "targetId": "tls-007",
+    "type": "network",
+    "strength": "soft",
+    "description": "ATM Monitoring and Alerting depends on tls-007"
+  },
+  {
+    "id": "dep-065",
+    "sourceId": "atm-012",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Monitoring and Alerting depends on pki-005"
+  },
+  {
+    "id": "dep-066",
+    "sourceId": "atm-013",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Journal Encryption depends on km-001"
+  },
+  {
+    "id": "dep-067",
+    "sourceId": "atm-013",
+    "targetId": "db-010",
+    "type": "data",
+    "strength": "soft",
+    "description": "ATM Journal Encryption depends on db-010"
+  },
+  {
+    "id": "dep-068",
+    "sourceId": "atm-014",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Network VPN depends on pki-005"
+  },
+  {
+    "id": "dep-069",
+    "sourceId": "atm-014",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ATM Network VPN depends on km-001"
+  },
+  {
+    "id": "dep-070",
+    "sourceId": "mob-001",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Mobile Banking TLS Pinning depends on pki-004"
+  },
+  {
+    "id": "dep-071",
+    "sourceId": "mob-001",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Mobile Banking TLS Pinning depends on tls-003"
+  },
+  {
+    "id": "dep-072",
+    "sourceId": "mob-002",
+    "targetId": "auth-001",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Mobile OAuth2 Authorization Server depends on auth-001"
+  },
+  {
+    "id": "dep-073",
+    "sourceId": "mob-002",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Mobile OAuth2 Authorization Server depends on tls-003"
+  },
+  {
+    "id": "dep-074",
+    "sourceId": "mob-002",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Mobile OAuth2 Authorization Server depends on pki-005"
+  },
+  {
+    "id": "dep-075",
+    "sourceId": "mob-003",
+    "targetId": "auth-003",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Biometric Authentication Gateway depends on auth-003"
+  },
+  {
+    "id": "dep-076",
+    "sourceId": "mob-003",
+    "targetId": "mob-002",
+    "type": "network",
+    "strength": "soft",
+    "description": "Biometric Authentication Gateway depends on mob-002"
+  },
+  {
+    "id": "dep-077",
+    "sourceId": "mob-004",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Push Notification Encryption depends on tls-003"
+  },
+  {
+    "id": "dep-078",
+    "sourceId": "mob-004",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Push Notification Encryption depends on km-001"
+  },
+  {
+    "id": "dep-079",
+    "sourceId": "mob-005",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Mobile Check Deposit API depends on tls-003"
+  },
+  {
+    "id": "dep-080",
+    "sourceId": "mob-005",
+    "targetId": "auth-001",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Mobile Check Deposit API depends on auth-001"
+  },
+  {
+    "id": "dep-081",
+    "sourceId": "mob-005",
+    "targetId": "mob-002",
+    "type": "network",
+    "strength": "soft",
+    "description": "Mobile Check Deposit API depends on mob-002"
+  },
+  {
+    "id": "dep-082",
+    "sourceId": "mob-006",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "P2P Transfer API depends on tls-003"
+  },
+  {
+    "id": "dep-083",
+    "sourceId": "mob-006",
+    "targetId": "auth-001",
+    "type": "auth",
+    "strength": "hard",
+    "description": "P2P Transfer API depends on auth-001"
+  },
+  {
+    "id": "dep-084",
+    "sourceId": "mob-006",
+    "targetId": "pg-009",
+    "type": "network",
+    "strength": "soft",
+    "description": "P2P Transfer API depends on pg-009"
+  },
+  {
+    "id": "dep-085",
+    "sourceId": "mob-007",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Bill Pay Service API depends on tls-003"
+  },
+  {
+    "id": "dep-086",
+    "sourceId": "mob-007",
+    "targetId": "auth-001",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Bill Pay Service API depends on auth-001"
+  },
+  {
+    "id": "dep-087",
+    "sourceId": "mob-007",
+    "targetId": "pg-005",
+    "type": "network",
+    "strength": "soft",
+    "description": "Bill Pay Service API depends on pg-005"
+  },
+  {
+    "id": "dep-088",
+    "sourceId": "mob-008",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Account Aggregation API depends on tls-003"
+  },
+  {
+    "id": "dep-089",
+    "sourceId": "mob-008",
+    "targetId": "auth-006",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Account Aggregation API depends on auth-006"
+  },
+  {
+    "id": "dep-090",
+    "sourceId": "mob-008",
+    "targetId": "mob-002",
+    "type": "network",
+    "strength": "soft",
+    "description": "Account Aggregation API depends on mob-002"
+  },
+  {
+    "id": "dep-091",
+    "sourceId": "mob-009",
+    "targetId": "hsm-003",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Digital Wallet Provisioning depends on hsm-003"
+  },
+  {
+    "id": "dep-092",
+    "sourceId": "mob-009",
+    "targetId": "card-005",
+    "type": "network",
+    "strength": "soft",
+    "description": "Digital Wallet Provisioning depends on card-005"
+  },
+  {
+    "id": "dep-093",
+    "sourceId": "mob-009",
+    "targetId": "auth-001",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Digital Wallet Provisioning depends on auth-001"
+  },
+  {
+    "id": "dep-094",
+    "sourceId": "mob-010",
+    "targetId": "auth-001",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Step-Up Authentication Service depends on auth-001"
+  },
+  {
+    "id": "dep-095",
+    "sourceId": "mob-010",
+    "targetId": "auth-007",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Step-Up Authentication Service depends on auth-007"
+  },
+  {
+    "id": "dep-096",
+    "sourceId": "mob-010",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Step-Up Authentication Service depends on tls-003"
+  },
+  {
+    "id": "dep-097",
+    "sourceId": "mob-011",
+    "targetId": "auth-011",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Mobile Session Management depends on auth-011"
+  },
+  {
+    "id": "dep-098",
+    "sourceId": "mob-011",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Mobile Session Management depends on tls-003"
+  },
+  {
+    "id": "dep-099",
+    "sourceId": "mob-012",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "API Rate Limiting Service depends on tls-003"
+  },
+  {
+    "id": "dep-100",
+    "sourceId": "mob-013",
+    "targetId": "auth-007",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Mobile OTP Generator depends on auth-007"
+  },
+  {
+    "id": "dep-101",
+    "sourceId": "mob-013",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Mobile OTP Generator depends on km-001"
+  },
+  {
+    "id": "dep-102",
+    "sourceId": "mob-014",
+    "targetId": "cs-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Mobile App Integrity Check depends on cs-003"
+  },
+  {
+    "id": "dep-103",
+    "sourceId": "mob-014",
+    "targetId": "pki-006",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Mobile App Integrity Check depends on pki-006"
+  },
+  {
+    "id": "dep-104",
+    "sourceId": "tls-001",
+    "targetId": "pki-003",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Service Mesh mTLS (Istio) depends on pki-003"
+  },
+  {
+    "id": "dep-105",
+    "sourceId": "tls-001",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Service Mesh mTLS (Istio) depends on pki-005"
+  },
+  {
+    "id": "dep-106",
+    "sourceId": "tls-002",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Kubernetes Ingress TLS depends on pki-004"
+  },
+  {
+    "id": "dep-107",
+    "sourceId": "tls-002",
+    "targetId": "pki-011",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Kubernetes Ingress TLS depends on pki-011"
+  },
+  {
+    "id": "dep-108",
+    "sourceId": "tls-003",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "API Gateway TLS Termination depends on pki-004"
+  },
+  {
+    "id": "dep-109",
+    "sourceId": "tls-003",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "API Gateway TLS Termination depends on pki-005"
+  },
+  {
+    "id": "dep-110",
+    "sourceId": "tls-004",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Database Connection TLS depends on pki-005"
+  },
+  {
+    "id": "dep-111",
+    "sourceId": "tls-004",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Database Connection TLS depends on km-001"
+  },
+  {
+    "id": "dep-112",
+    "sourceId": "tls-005",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Message Queue TLS (Kafka) depends on pki-005"
+  },
+  {
+    "id": "dep-113",
+    "sourceId": "tls-006",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Microservice mTLS (Non-Mesh) depends on pki-005"
+  },
+  {
+    "id": "dep-114",
+    "sourceId": "tls-007",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Monitoring Stack TLS (Prometheus/Grafana) depends on pki-005"
+  },
+  {
+    "id": "dep-115",
+    "sourceId": "tls-008",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Log Aggregation TLS (ELK) depends on pki-005"
+  },
+  {
+    "id": "dep-116",
+    "sourceId": "tls-009",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "CI/CD Pipeline TLS depends on pki-005"
+  },
+  {
+    "id": "dep-117",
+    "sourceId": "tls-009",
+    "targetId": "cs-001",
+    "type": "network",
+    "strength": "soft",
+    "description": "CI/CD Pipeline TLS depends on cs-001"
+  },
+  {
+    "id": "dep-118",
+    "sourceId": "tls-010",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Service Discovery TLS (Consul) depends on pki-005"
+  },
+  {
+    "id": "dep-119",
+    "sourceId": "tls-011",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Config Server TLS (Spring Cloud) depends on pki-005"
+  },
+  {
+    "id": "dep-120",
+    "sourceId": "tls-011",
+    "targetId": "tls-012",
+    "type": "network",
+    "strength": "soft",
+    "description": "Config Server TLS (Spring Cloud) depends on tls-012"
+  },
+  {
+    "id": "dep-121",
+    "sourceId": "tls-012",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Secrets Vault TLS (HashiCorp Vault) depends on pki-005"
+  },
+  {
+    "id": "dep-122",
+    "sourceId": "tls-012",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Secrets Vault TLS (HashiCorp Vault) depends on hsm-004"
+  },
+  {
+    "id": "dep-123",
+    "sourceId": "tls-013",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Event Streaming TLS (Kafka Connect) depends on pki-005"
+  },
+  {
+    "id": "dep-124",
+    "sourceId": "tls-013",
+    "targetId": "tls-005",
+    "type": "network",
+    "strength": "soft",
+    "description": "Event Streaming TLS (Kafka Connect) depends on tls-005"
+  },
+  {
+    "id": "dep-125",
+    "sourceId": "tls-014",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Batch Processing TLS (Spring Batch) depends on pki-005"
+  },
+  {
+    "id": "dep-126",
+    "sourceId": "tls-014",
+    "targetId": "tls-004",
+    "type": "network",
+    "strength": "soft",
+    "description": "Batch Processing TLS (Spring Batch) depends on tls-004"
+  },
+  {
+    "id": "dep-127",
+    "sourceId": "tls-015",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Data Lake TLS (Spark/Hadoop) depends on pki-005"
+  },
+  {
+    "id": "dep-128",
+    "sourceId": "tls-016",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "DNS-over-TLS Resolver depends on pki-005"
+  },
+  {
+    "id": "dep-129",
+    "sourceId": "tls-017",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Admin Console TLS depends on pki-005"
+  },
+  {
+    "id": "dep-130",
+    "sourceId": "tls-017",
+    "targetId": "auth-002",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Admin Console TLS depends on auth-002"
+  },
+  {
+    "id": "dep-131",
+    "sourceId": "tls-018",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Load Balancer TLS (F5) depends on pki-004"
+  },
+  {
+    "id": "dep-132",
+    "sourceId": "hsm-001",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Payment HSM Cluster (Thales Luna) depends on km-001"
+  },
+  {
+    "id": "dep-133",
+    "sourceId": "hsm-001",
+    "targetId": "km-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Payment HSM Cluster (Thales Luna) depends on km-002"
+  },
+  {
+    "id": "dep-134",
+    "sourceId": "hsm-002",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "PIN Translation HSM (Thales payShield) depends on km-001"
+  },
+  {
+    "id": "dep-135",
+    "sourceId": "hsm-002",
+    "targetId": "km-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "PIN Translation HSM (Thales payShield) depends on km-004"
+  },
+  {
+    "id": "dep-136",
+    "sourceId": "hsm-003",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Tokenization HSM depends on km-001"
+  },
+  {
+    "id": "dep-137",
+    "sourceId": "hsm-003",
+    "targetId": "km-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Tokenization HSM depends on km-005"
+  },
+  {
+    "id": "dep-138",
+    "sourceId": "hsm-004",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Code Signing HSM depends on km-001"
+  },
+  {
+    "id": "dep-139",
+    "sourceId": "hsm-004",
+    "targetId": "km-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Code Signing HSM depends on km-002"
+  },
+  {
+    "id": "dep-140",
+    "sourceId": "hsm-005",
+    "targetId": "km-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Root CA HSM depends on km-002"
+  },
+  {
+    "id": "dep-141",
+    "sourceId": "hsm-005",
+    "targetId": "km-006",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Root CA HSM depends on km-006"
+  },
+  {
+    "id": "dep-142",
+    "sourceId": "hsm-006",
+    "targetId": "km-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Key Ceremony HSM depends on km-002"
+  },
+  {
+    "id": "dep-143",
+    "sourceId": "hsm-007",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Cloud HSM (AWS CloudHSM) depends on km-001"
+  },
+  {
+    "id": "dep-144",
+    "sourceId": "hsm-008",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "HSM Backup and Cloning depends on hsm-001"
+  },
+  {
+    "id": "dep-145",
+    "sourceId": "hsm-008",
+    "targetId": "hsm-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "HSM Backup and Cloning depends on hsm-005"
+  },
+  {
+    "id": "dep-146",
+    "sourceId": "hsm-008",
+    "targetId": "km-006",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "HSM Backup and Cloning depends on km-006"
+  },
+  {
+    "id": "dep-147",
+    "sourceId": "auth-001",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Customer SSO Platform depends on pki-004"
+  },
+  {
+    "id": "dep-148",
+    "sourceId": "auth-001",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Customer SSO Platform depends on tls-003"
+  },
+  {
+    "id": "dep-149",
+    "sourceId": "auth-002",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Employee Active Directory depends on pki-005"
+  },
+  {
+    "id": "dep-150",
+    "sourceId": "auth-002",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Employee Active Directory depends on km-001"
+  },
+  {
+    "id": "dep-151",
+    "sourceId": "auth-003",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "FIDO2 WebAuthn Server depends on tls-003"
+  },
+  {
+    "id": "dep-152",
+    "sourceId": "auth-003",
+    "targetId": "auth-001",
+    "type": "auth",
+    "strength": "hard",
+    "description": "FIDO2 WebAuthn Server depends on auth-001"
+  },
+  {
+    "id": "dep-153",
+    "sourceId": "auth-004",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "API Key Management depends on km-001"
+  },
+  {
+    "id": "dep-154",
+    "sourceId": "auth-004",
+    "targetId": "tls-012",
+    "type": "network",
+    "strength": "soft",
+    "description": "API Key Management depends on tls-012"
+  },
+  {
+    "id": "dep-155",
+    "sourceId": "auth-005",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "JWT Token Service depends on km-001"
+  },
+  {
+    "id": "dep-156",
+    "sourceId": "auth-005",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "JWT Token Service depends on pki-005"
+  },
+  {
+    "id": "dep-157",
+    "sourceId": "auth-006",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Partner OAuth2 Gateway depends on pki-004"
+  },
+  {
+    "id": "dep-158",
+    "sourceId": "auth-006",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Partner OAuth2 Gateway depends on tls-003"
+  },
+  {
+    "id": "dep-159",
+    "sourceId": "auth-006",
+    "targetId": "auth-001",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Partner OAuth2 Gateway depends on auth-001"
+  },
+  {
+    "id": "dep-160",
+    "sourceId": "auth-007",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "MFA TOTP Service depends on km-001"
+  },
+  {
+    "id": "dep-161",
+    "sourceId": "auth-008",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "RADIUS Authentication Server depends on pki-005"
+  },
+  {
+    "id": "dep-162",
+    "sourceId": "auth-008",
+    "targetId": "auth-002",
+    "type": "auth",
+    "strength": "hard",
+    "description": "RADIUS Authentication Server depends on auth-002"
+  },
+  {
+    "id": "dep-163",
+    "sourceId": "auth-009",
+    "targetId": "pki-003",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Smart Card Authentication depends on pki-003"
+  },
+  {
+    "id": "dep-164",
+    "sourceId": "auth-009",
+    "targetId": "auth-002",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Smart Card Authentication depends on auth-002"
+  },
+  {
+    "id": "dep-165",
+    "sourceId": "auth-010",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Certificate-Based Authentication depends on pki-002"
+  },
+  {
+    "id": "dep-166",
+    "sourceId": "auth-010",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Certificate-Based Authentication depends on pki-005"
+  },
+  {
+    "id": "dep-167",
+    "sourceId": "auth-011",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Session Token Service depends on km-001"
+  },
+  {
+    "id": "dep-168",
+    "sourceId": "auth-012",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "SAML Federation Service depends on pki-005"
+  },
+  {
+    "id": "dep-169",
+    "sourceId": "auth-012",
+    "targetId": "auth-002",
+    "type": "auth",
+    "strength": "hard",
+    "description": "SAML Federation Service depends on auth-002"
+  },
+  {
+    "id": "dep-170",
+    "sourceId": "auth-013",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Privileged Access Management depends on pki-005"
+  },
+  {
+    "id": "dep-171",
+    "sourceId": "auth-013",
+    "targetId": "auth-002",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Privileged Access Management depends on auth-002"
+  },
+  {
+    "id": "dep-172",
+    "sourceId": "auth-013",
+    "targetId": "tls-012",
+    "type": "network",
+    "strength": "soft",
+    "description": "Privileged Access Management depends on tls-012"
+  },
+  {
+    "id": "dep-173",
+    "sourceId": "auth-014",
+    "targetId": "auth-002",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Identity Governance (SailPoint) depends on auth-002"
+  },
+  {
+    "id": "dep-174",
+    "sourceId": "auth-014",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Identity Governance (SailPoint) depends on tls-003"
+  },
+  {
+    "id": "dep-175",
+    "sourceId": "auth-015",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Bot/Service Account Authentication depends on pki-005"
+  },
+  {
+    "id": "dep-176",
+    "sourceId": "auth-015",
+    "targetId": "tls-012",
+    "type": "network",
+    "strength": "soft",
+    "description": "Bot/Service Account Authentication depends on tls-012"
+  },
+  {
+    "id": "dep-177",
+    "sourceId": "auth-015",
+    "targetId": "auth-005",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Bot/Service Account Authentication depends on auth-005"
+  },
+  {
+    "id": "dep-178",
+    "sourceId": "auth-016",
+    "targetId": "auth-001",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Customer API Authentication depends on auth-001"
+  },
+  {
+    "id": "dep-179",
+    "sourceId": "auth-016",
+    "targetId": "auth-004",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Customer API Authentication depends on auth-004"
+  },
+  {
+    "id": "dep-180",
+    "sourceId": "auth-016",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Customer API Authentication depends on tls-003"
+  },
+  {
+    "id": "dep-181",
+    "sourceId": "card-001",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Card Network Key Exchange depends on hsm-001"
+  },
+  {
+    "id": "dep-182",
+    "sourceId": "card-001",
+    "targetId": "km-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Card Network Key Exchange depends on km-005"
+  },
+  {
+    "id": "dep-183",
+    "sourceId": "card-002",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "EMV Chip Card Processing depends on hsm-001"
+  },
+  {
+    "id": "dep-184",
+    "sourceId": "card-002",
+    "targetId": "card-001",
+    "type": "network",
+    "strength": "soft",
+    "description": "EMV Chip Card Processing depends on card-001"
+  },
+  {
+    "id": "dep-185",
+    "sourceId": "card-002",
+    "targetId": "km-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "EMV Chip Card Processing depends on km-005"
+  },
+  {
+    "id": "dep-186",
+    "sourceId": "card-003",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Contactless NFC Processing depends on hsm-001"
+  },
+  {
+    "id": "dep-187",
+    "sourceId": "card-003",
+    "targetId": "card-001",
+    "type": "network",
+    "strength": "soft",
+    "description": "Contactless NFC Processing depends on card-001"
+  },
+  {
+    "id": "dep-188",
+    "sourceId": "card-004",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "3D Secure Authentication depends on hsm-001"
+  },
+  {
+    "id": "dep-189",
+    "sourceId": "card-004",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "3D Secure Authentication depends on pki-004"
+  },
+  {
+    "id": "dep-190",
+    "sourceId": "card-004",
+    "targetId": "auth-001",
+    "type": "auth",
+    "strength": "hard",
+    "description": "3D Secure Authentication depends on auth-001"
+  },
+  {
+    "id": "dep-191",
+    "sourceId": "card-005",
+    "targetId": "hsm-003",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "PCI Token Vault depends on hsm-003"
+  },
+  {
+    "id": "dep-192",
+    "sourceId": "card-005",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "PCI Token Vault depends on km-001"
+  },
+  {
+    "id": "dep-193",
+    "sourceId": "card-006",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "BIN Routing Engine depends on km-001"
+  },
+  {
+    "id": "dep-194",
+    "sourceId": "card-007",
+    "targetId": "hsm-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "PIN Block Translation depends on hsm-002"
+  },
+  {
+    "id": "dep-195",
+    "sourceId": "card-007",
+    "targetId": "km-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "PIN Block Translation depends on km-004"
+  },
+  {
+    "id": "dep-196",
+    "sourceId": "card-008",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Card Issuance Key Management depends on hsm-001"
+  },
+  {
+    "id": "dep-197",
+    "sourceId": "card-008",
+    "targetId": "km-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Card Issuance Key Management depends on km-005"
+  },
+  {
+    "id": "dep-198",
+    "sourceId": "card-008",
+    "targetId": "km-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Card Issuance Key Management depends on km-002"
+  },
+  {
+    "id": "dep-199",
+    "sourceId": "card-009",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Prepaid Card Platform depends on hsm-001"
+  },
+  {
+    "id": "dep-200",
+    "sourceId": "card-009",
+    "targetId": "card-001",
+    "type": "network",
+    "strength": "soft",
+    "description": "Prepaid Card Platform depends on card-001"
+  },
+  {
+    "id": "dep-201",
+    "sourceId": "card-010",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Loyalty Points Encryption depends on km-001"
+  },
+  {
+    "id": "dep-202",
+    "sourceId": "card-010",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Loyalty Points Encryption depends on tls-003"
+  },
+  {
+    "id": "dep-203",
+    "sourceId": "card-011",
+    "targetId": "pki-007",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Dispute Resolution Signing depends on pki-007"
+  },
+  {
+    "id": "dep-204",
+    "sourceId": "card-011",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Dispute Resolution Signing depends on hsm-004"
+  },
+  {
+    "id": "dep-205",
+    "sourceId": "card-012",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Cardholder Profile Encryption depends on km-001"
+  },
+  {
+    "id": "dep-206",
+    "sourceId": "card-012",
+    "targetId": "hsm-003",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Cardholder Profile Encryption depends on hsm-003"
+  },
+  {
+    "id": "dep-207",
+    "sourceId": "vs-001",
+    "targetId": "tls-004",
+    "type": "network",
+    "strength": "soft",
+    "description": "Temenos T24 Core Banking depends on tls-004"
+  },
+  {
+    "id": "dep-208",
+    "sourceId": "vs-001",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Temenos T24 Core Banking depends on pki-005"
+  },
+  {
+    "id": "dep-209",
+    "sourceId": "vs-002",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "FIS Modern Banking Platform depends on tls-003"
+  },
+  {
+    "id": "dep-210",
+    "sourceId": "vs-002",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "FIS Modern Banking Platform depends on pki-004"
+  },
+  {
+    "id": "dep-211",
+    "sourceId": "vs-003",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Salesforce Financial Services Cloud depends on tls-003"
+  },
+  {
+    "id": "dep-212",
+    "sourceId": "vs-004",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Featurespace ARIC Fraud Engine depends on tls-003"
+  },
+  {
+    "id": "dep-213",
+    "sourceId": "vs-004",
+    "targetId": "tls-005",
+    "type": "network",
+    "strength": "soft",
+    "description": "Featurespace ARIC Fraud Engine depends on tls-005"
+  },
+  {
+    "id": "dep-214",
+    "sourceId": "vs-005",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "FICO Falcon Fraud Manager depends on tls-003"
+  },
+  {
+    "id": "dep-215",
+    "sourceId": "vs-005",
+    "targetId": "card-001",
+    "type": "network",
+    "strength": "soft",
+    "description": "FICO Falcon Fraud Manager depends on card-001"
+  },
+  {
+    "id": "dep-216",
+    "sourceId": "vs-006",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Jumio Identity Verification depends on tls-003"
+  },
+  {
+    "id": "dep-217",
+    "sourceId": "vs-007",
+    "targetId": "hsm-007",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "AWS CloudHSM Service depends on hsm-007"
+  },
+  {
+    "id": "dep-218",
+    "sourceId": "vs-009",
+    "targetId": "auth-001",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Azure AD B2C Integration depends on auth-001"
+  },
+  {
+    "id": "dep-219",
+    "sourceId": "vs-010",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "SendGrid Transactional Email depends on tls-003"
+  },
+  {
+    "id": "dep-220",
+    "sourceId": "vs-011",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Twilio SMS/Voice Service depends on tls-003"
+  },
+  {
+    "id": "dep-221",
+    "sourceId": "vs-011",
+    "targetId": "auth-007",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Twilio SMS/Voice Service depends on auth-007"
+  },
+  {
+    "id": "dep-222",
+    "sourceId": "vs-012",
+    "targetId": "auth-002",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Box Enterprise Content depends on auth-002"
+  },
+  {
+    "id": "dep-223",
+    "sourceId": "vs-013",
+    "targetId": "auth-002",
+    "type": "auth",
+    "strength": "hard",
+    "description": "RSA Archer GRC Platform depends on auth-002"
+  },
+  {
+    "id": "dep-224",
+    "sourceId": "vs-013",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "RSA Archer GRC Platform depends on tls-003"
+  },
+  {
+    "id": "dep-225",
+    "sourceId": "vs-014",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Bloomberg Terminal Integration depends on tls-003"
+  },
+  {
+    "id": "dep-226",
+    "sourceId": "vs-015",
+    "targetId": "tls-004",
+    "type": "network",
+    "strength": "soft",
+    "description": "Murex MX.3 Trading Platform depends on tls-004"
+  },
+  {
+    "id": "dep-227",
+    "sourceId": "vs-015",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Murex MX.3 Trading Platform depends on pki-005"
+  },
+  {
+    "id": "dep-228",
+    "sourceId": "vs-016",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Card Processor Gateway (First Data) depends on hsm-001"
+  },
+  {
+    "id": "dep-229",
+    "sourceId": "vs-016",
+    "targetId": "card-001",
+    "type": "network",
+    "strength": "soft",
+    "description": "Card Processor Gateway (First Data) depends on card-001"
+  },
+  {
+    "id": "dep-230",
+    "sourceId": "vs-016",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Card Processor Gateway (First Data) depends on pki-004"
+  },
+  {
+    "id": "dep-231",
+    "sourceId": "vs-017",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Actimize AML Platform depends on tls-003"
+  },
+  {
+    "id": "dep-232",
+    "sourceId": "vs-017",
+    "targetId": "tls-005",
+    "type": "network",
+    "strength": "soft",
+    "description": "Actimize AML Platform depends on tls-005"
+  },
+  {
+    "id": "dep-233",
+    "sourceId": "vs-018",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Wolters Kluwer RegTech depends on tls-003"
+  },
+  {
+    "id": "dep-234",
+    "sourceId": "vs-018",
+    "targetId": "cb-008",
+    "type": "data",
+    "strength": "soft",
+    "description": "Wolters Kluwer RegTech depends on cb-008"
+  },
+  {
+    "id": "dep-235",
+    "sourceId": "ib-001",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "SWIFT Alliance Messaging depends on hsm-001"
+  },
+  {
+    "id": "dep-236",
+    "sourceId": "ib-001",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "SWIFT Alliance Messaging depends on pki-001"
+  },
+  {
+    "id": "dep-237",
+    "sourceId": "ib-001",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "SWIFT Alliance Messaging depends on km-001"
+  },
+  {
+    "id": "dep-238",
+    "sourceId": "ib-002",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "FIX Protocol Gateway depends on pki-004"
+  },
+  {
+    "id": "dep-239",
+    "sourceId": "ib-002",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "FIX Protocol Gateway depends on tls-003"
+  },
+  {
+    "id": "dep-240",
+    "sourceId": "ib-003",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ISO 20022 Message Signing depends on hsm-001"
+  },
+  {
+    "id": "dep-241",
+    "sourceId": "ib-003",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "ISO 20022 Message Signing depends on pki-002"
+  },
+  {
+    "id": "dep-242",
+    "sourceId": "ib-004",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Correspondent Bank Authentication depends on pki-002"
+  },
+  {
+    "id": "dep-243",
+    "sourceId": "ib-004",
+    "targetId": "pki-012",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Correspondent Bank Authentication depends on pki-012"
+  },
+  {
+    "id": "dep-244",
+    "sourceId": "ib-005",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "RTGS Settlement System depends on hsm-001"
+  },
+  {
+    "id": "dep-245",
+    "sourceId": "ib-005",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "RTGS Settlement System depends on pki-001"
+  },
+  {
+    "id": "dep-246",
+    "sourceId": "ib-005",
+    "targetId": "ib-006",
+    "type": "network",
+    "strength": "soft",
+    "description": "RTGS Settlement System depends on ib-006"
+  },
+  {
+    "id": "dep-247",
+    "sourceId": "ib-006",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Fedwire Funds Service depends on hsm-001"
+  },
+  {
+    "id": "dep-248",
+    "sourceId": "ib-006",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Fedwire Funds Service depends on pki-001"
+  },
+  {
+    "id": "dep-249",
+    "sourceId": "ib-007",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "CHIPS Clearing Network depends on hsm-001"
+  },
+  {
+    "id": "dep-250",
+    "sourceId": "ib-007",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "CHIPS Clearing Network depends on pki-001"
+  },
+  {
+    "id": "dep-251",
+    "sourceId": "ib-008",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "CLS FX Settlement depends on hsm-001"
+  },
+  {
+    "id": "dep-252",
+    "sourceId": "ib-008",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "CLS FX Settlement depends on pki-001"
+  },
+  {
+    "id": "dep-253",
+    "sourceId": "ib-008",
+    "targetId": "ib-001",
+    "type": "network",
+    "strength": "soft",
+    "description": "CLS FX Settlement depends on ib-001"
+  },
+  {
+    "id": "dep-254",
+    "sourceId": "ib-009",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "TARGET2 RTGS Gateway depends on hsm-001"
+  },
+  {
+    "id": "dep-255",
+    "sourceId": "ib-009",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "TARGET2 RTGS Gateway depends on pki-001"
+  },
+  {
+    "id": "dep-256",
+    "sourceId": "ib-009",
+    "targetId": "ib-001",
+    "type": "network",
+    "strength": "soft",
+    "description": "TARGET2 RTGS Gateway depends on ib-001"
+  },
+  {
+    "id": "dep-257",
+    "sourceId": "ib-010",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "Interbank API Hub depends on tls-003"
+  },
+  {
+    "id": "dep-258",
+    "sourceId": "ib-010",
+    "targetId": "pki-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Interbank API Hub depends on pki-004"
+  },
+  {
+    "id": "dep-259",
+    "sourceId": "ib-010",
+    "targetId": "auth-006",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Interbank API Hub depends on auth-006"
+  },
+  {
+    "id": "dep-260",
+    "sourceId": "cb-001",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "General Ledger Encryption depends on km-001"
+  },
+  {
+    "id": "dep-261",
+    "sourceId": "cb-001",
+    "targetId": "km-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "General Ledger Encryption depends on km-005"
+  },
+  {
+    "id": "dep-262",
+    "sourceId": "cb-002",
+    "targetId": "pki-007",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Loan Document Signing depends on pki-007"
+  },
+  {
+    "id": "dep-263",
+    "sourceId": "cb-002",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Loan Document Signing depends on hsm-004"
+  },
+  {
+    "id": "dep-264",
+    "sourceId": "cb-003",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Trade Settlement Engine depends on hsm-001"
+  },
+  {
+    "id": "dep-265",
+    "sourceId": "cb-003",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Trade Settlement Engine depends on pki-002"
+  },
+  {
+    "id": "dep-266",
+    "sourceId": "cb-003",
+    "targetId": "ib-002",
+    "type": "network",
+    "strength": "soft",
+    "description": "Trade Settlement Engine depends on ib-002"
+  },
+  {
+    "id": "dep-267",
+    "sourceId": "cb-004",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Treasury Management TLS depends on pki-002"
+  },
+  {
+    "id": "dep-268",
+    "sourceId": "cb-004",
+    "targetId": "tls-004",
+    "type": "network",
+    "strength": "soft",
+    "description": "Treasury Management TLS depends on tls-004"
+  },
+  {
+    "id": "dep-269",
+    "sourceId": "cb-005",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Wire Transfer Signing depends on hsm-001"
+  },
+  {
+    "id": "dep-270",
+    "sourceId": "cb-005",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Wire Transfer Signing depends on pki-002"
+  },
+  {
+    "id": "dep-271",
+    "sourceId": "cb-006",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Account Opening Encryption depends on km-001"
+  },
+  {
+    "id": "dep-272",
+    "sourceId": "cb-006",
+    "targetId": "hsm-003",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Account Opening Encryption depends on hsm-003"
+  },
+  {
+    "id": "dep-273",
+    "sourceId": "cb-007",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Interest Calculation Engine depends on km-001"
+  },
+  {
+    "id": "dep-274",
+    "sourceId": "cb-007",
+    "targetId": "cb-001",
+    "type": "data",
+    "strength": "soft",
+    "description": "Interest Calculation Engine depends on cb-001"
+  },
+  {
+    "id": "dep-275",
+    "sourceId": "cb-008",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Regulatory Reporting Encryption depends on pki-002"
+  },
+  {
+    "id": "dep-276",
+    "sourceId": "cb-008",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Regulatory Reporting Encryption depends on hsm-004"
+  },
+  {
+    "id": "dep-277",
+    "sourceId": "cb-009",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Core Banking TDE depends on km-001"
+  },
+  {
+    "id": "dep-278",
+    "sourceId": "cb-009",
+    "targetId": "km-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Core Banking TDE depends on km-005"
+  },
+  {
+    "id": "dep-279",
+    "sourceId": "cb-010",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Reconciliation Engine depends on km-001"
+  },
+  {
+    "id": "dep-280",
+    "sourceId": "cb-010",
+    "targetId": "cb-001",
+    "type": "data",
+    "strength": "soft",
+    "description": "Reconciliation Engine depends on cb-001"
+  },
+  {
+    "id": "dep-281",
+    "sourceId": "pki-001",
+    "targetId": "hsm-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Enterprise Root CA depends on hsm-005"
+  },
+  {
+    "id": "dep-282",
+    "sourceId": "pki-002",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Intermediate CA - Banking Services depends on pki-001"
+  },
+  {
+    "id": "dep-283",
+    "sourceId": "pki-002",
+    "targetId": "hsm-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Intermediate CA - Banking Services depends on hsm-005"
+  },
+  {
+    "id": "dep-284",
+    "sourceId": "pki-003",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Intermediate CA - Infrastructure depends on pki-001"
+  },
+  {
+    "id": "dep-285",
+    "sourceId": "pki-003",
+    "targetId": "hsm-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Intermediate CA - Infrastructure depends on hsm-005"
+  },
+  {
+    "id": "dep-286",
+    "sourceId": "pki-005",
+    "targetId": "pki-003",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Internal TLS Certificate Pool depends on pki-003"
+  },
+  {
+    "id": "dep-287",
+    "sourceId": "pki-006",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Code Signing CA depends on pki-001"
+  },
+  {
+    "id": "dep-288",
+    "sourceId": "pki-006",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Code Signing CA depends on hsm-004"
+  },
+  {
+    "id": "dep-289",
+    "sourceId": "pki-007",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Document Signing CA depends on pki-001"
+  },
+  {
+    "id": "dep-290",
+    "sourceId": "pki-007",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Document Signing CA depends on hsm-004"
+  },
+  {
+    "id": "dep-291",
+    "sourceId": "pki-008",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "S/MIME Email CA depends on pki-001"
+  },
+  {
+    "id": "dep-292",
+    "sourceId": "pki-009",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "OCSP Responder depends on pki-002"
+  },
+  {
+    "id": "dep-293",
+    "sourceId": "pki-009",
+    "targetId": "pki-003",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "OCSP Responder depends on pki-003"
+  },
+  {
+    "id": "dep-294",
+    "sourceId": "pki-010",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "CRL Distribution Service depends on pki-002"
+  },
+  {
+    "id": "dep-295",
+    "sourceId": "pki-010",
+    "targetId": "pki-003",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "CRL Distribution Service depends on pki-003"
+  },
+  {
+    "id": "dep-296",
+    "sourceId": "pki-011",
+    "targetId": "pki-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Certificate Lifecycle Management depends on pki-002"
+  },
+  {
+    "id": "dep-297",
+    "sourceId": "pki-011",
+    "targetId": "pki-003",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Certificate Lifecycle Management depends on pki-003"
+  },
+  {
+    "id": "dep-298",
+    "sourceId": "pki-011",
+    "targetId": "tls-012",
+    "type": "network",
+    "strength": "soft",
+    "description": "Certificate Lifecycle Management depends on tls-012"
+  },
+  {
+    "id": "dep-299",
+    "sourceId": "pki-012",
+    "targetId": "pki-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Partner Trust CA depends on pki-001"
+  },
+  {
+    "id": "dep-300",
+    "sourceId": "pki-012",
+    "targetId": "hsm-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Partner Trust CA depends on hsm-005"
+  },
+  {
+    "id": "dep-301",
+    "sourceId": "km-001",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Enterprise Key Management System depends on hsm-001"
+  },
+  {
+    "id": "dep-302",
+    "sourceId": "km-001",
+    "targetId": "hsm-007",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Enterprise Key Management System depends on hsm-007"
+  },
+  {
+    "id": "dep-303",
+    "sourceId": "km-002",
+    "targetId": "hsm-006",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Key Ceremony Management depends on hsm-006"
+  },
+  {
+    "id": "dep-304",
+    "sourceId": "km-003",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Automated Key Rotation Service depends on km-001"
+  },
+  {
+    "id": "dep-305",
+    "sourceId": "km-003",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Automated Key Rotation Service depends on hsm-001"
+  },
+  {
+    "id": "dep-306",
+    "sourceId": "km-004",
+    "targetId": "hsm-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "DUKPT Key Management depends on hsm-002"
+  },
+  {
+    "id": "dep-307",
+    "sourceId": "km-005",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Master Derivation Key System depends on hsm-001"
+  },
+  {
+    "id": "dep-308",
+    "sourceId": "km-005",
+    "targetId": "km-002",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Master Derivation Key System depends on km-002"
+  },
+  {
+    "id": "dep-309",
+    "sourceId": "km-006",
+    "targetId": "hsm-008",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Key Escrow and Recovery depends on hsm-008"
+  },
+  {
+    "id": "dep-310",
+    "sourceId": "km-007",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Key Usage Audit System depends on km-001"
+  },
+  {
+    "id": "dep-311",
+    "sourceId": "km-007",
+    "targetId": "tls-008",
+    "type": "network",
+    "strength": "soft",
+    "description": "Key Usage Audit System depends on tls-008"
+  },
+  {
+    "id": "dep-312",
+    "sourceId": "km-008",
+    "targetId": "hsm-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "HSM Key Synchronization depends on hsm-001"
+  },
+  {
+    "id": "dep-313",
+    "sourceId": "km-008",
+    "targetId": "hsm-008",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "HSM Key Synchronization depends on hsm-008"
+  },
+  {
+    "id": "dep-314",
+    "sourceId": "db-001",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Customer Database TDE depends on km-001"
+  },
+  {
+    "id": "dep-315",
+    "sourceId": "db-002",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "PII Column-Level Encryption depends on km-001"
+  },
+  {
+    "id": "dep-316",
+    "sourceId": "db-002",
+    "targetId": "hsm-003",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "PII Column-Level Encryption depends on hsm-003"
+  },
+  {
+    "id": "dep-317",
+    "sourceId": "db-003",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Database Backup Encryption depends on km-001"
+  },
+  {
+    "id": "dep-318",
+    "sourceId": "db-004",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Data Warehouse Encryption depends on km-001"
+  },
+  {
+    "id": "dep-319",
+    "sourceId": "db-005",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Archive Data Encryption depends on km-001"
+  },
+  {
+    "id": "dep-320",
+    "sourceId": "db-006",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Database Replication Encryption depends on km-001"
+  },
+  {
+    "id": "dep-321",
+    "sourceId": "db-006",
+    "targetId": "tls-004",
+    "type": "network",
+    "strength": "soft",
+    "description": "Database Replication Encryption depends on tls-004"
+  },
+  {
+    "id": "dep-322",
+    "sourceId": "db-007",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Redis Cache Encryption depends on km-001"
+  },
+  {
+    "id": "dep-323",
+    "sourceId": "db-007",
+    "targetId": "pki-005",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Redis Cache Encryption depends on pki-005"
+  },
+  {
+    "id": "dep-324",
+    "sourceId": "db-008",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Elasticsearch Index Encryption depends on km-001"
+  },
+  {
+    "id": "dep-325",
+    "sourceId": "db-009",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Temp Data Encryption depends on km-001"
+  },
+  {
+    "id": "dep-326",
+    "sourceId": "db-010",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Audit Log Database Encryption depends on km-001"
+  },
+  {
+    "id": "dep-327",
+    "sourceId": "es-001",
+    "targetId": "pki-008",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Corporate S/MIME Email depends on pki-008"
+  },
+  {
+    "id": "dep-328",
+    "sourceId": "es-002",
+    "targetId": "pki-007",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "PDF Document Signing depends on pki-007"
+  },
+  {
+    "id": "dep-329",
+    "sourceId": "es-002",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "PDF Document Signing depends on hsm-004"
+  },
+  {
+    "id": "dep-330",
+    "sourceId": "es-003",
+    "targetId": "pki-007",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Regulatory Filing Signature depends on pki-007"
+  },
+  {
+    "id": "dep-331",
+    "sourceId": "es-003",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Regulatory Filing Signature depends on hsm-004"
+  },
+  {
+    "id": "dep-332",
+    "sourceId": "es-004",
+    "targetId": "pki-007",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Contract Signing Service depends on pki-007"
+  },
+  {
+    "id": "dep-333",
+    "sourceId": "es-005",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Notarization Service depends on hsm-004"
+  },
+  {
+    "id": "dep-334",
+    "sourceId": "es-005",
+    "targetId": "pki-007",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Notarization Service depends on pki-007"
+  },
+  {
+    "id": "dep-335",
+    "sourceId": "cs-001",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "CI/CD Pipeline Code Signing depends on hsm-004"
+  },
+  {
+    "id": "dep-336",
+    "sourceId": "cs-001",
+    "targetId": "pki-006",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "CI/CD Pipeline Code Signing depends on pki-006"
+  },
+  {
+    "id": "dep-337",
+    "sourceId": "cs-002",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Firmware Signing Service depends on hsm-004"
+  },
+  {
+    "id": "dep-338",
+    "sourceId": "cs-002",
+    "targetId": "pki-006",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Firmware Signing Service depends on pki-006"
+  },
+  {
+    "id": "dep-339",
+    "sourceId": "cs-003",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Mobile App Signing depends on hsm-004"
+  },
+  {
+    "id": "dep-340",
+    "sourceId": "cs-003",
+    "targetId": "pki-006",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Mobile App Signing depends on pki-006"
+  },
+  {
+    "id": "dep-341",
+    "sourceId": "cs-004",
+    "targetId": "hsm-004",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Container Image Signing depends on hsm-004"
+  },
+  {
+    "id": "dep-342",
+    "sourceId": "cs-004",
+    "targetId": "pki-006",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Container Image Signing depends on pki-006"
+  },
+  {
+    "id": "dep-343",
+    "sourceId": "cs-005",
+    "targetId": "pki-006",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "Script Execution Policy Signing depends on pki-006"
+  },
+  {
+    "id": "dep-344",
+    "sourceId": "vs-019",
+    "targetId": "auth-002",
+    "type": "auth",
+    "strength": "hard",
+    "description": "ServiceNow ITSM Integration depends on auth-002"
+  },
+  {
+    "id": "dep-345",
+    "sourceId": "vs-019",
+    "targetId": "tls-003",
+    "type": "network",
+    "strength": "soft",
+    "description": "ServiceNow ITSM Integration depends on tls-003"
+  },
+  {
+    "id": "dep-346",
+    "sourceId": "tls-019",
+    "targetId": "pki-003",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "DR Site VPN Tunnel depends on pki-003"
+  },
+  {
+    "id": "dep-347",
+    "sourceId": "tls-019",
+    "targetId": "km-001",
+    "type": "crypto",
+    "strength": "hard",
+    "description": "DR Site VPN Tunnel depends on km-001"
+  },
+  {
+    "id": "dep-348",
+    "sourceId": "auth-017",
+    "targetId": "auth-008",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Hardware Token MFA (RSA SecurID) depends on auth-008"
+  },
+  {
+    "id": "dep-349",
+    "sourceId": "auth-017",
+    "targetId": "auth-002",
+    "type": "auth",
+    "strength": "hard",
+    "description": "Hardware Token MFA (RSA SecurID) depends on auth-002"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "vendor-thales",
+    "name": "Thales",
+    "pqcReadiness": "committed",
+    "expectedPqcTimeline": "2025-Q4",
+    "contractRenewal": "2027-03-15",
+    "lockInLevel": 8,
+    "products": ["Luna HSM", "CipherTrust Manager", "payShield 10K"]
+  },
+  {
+    "id": "vendor-entrust",
+    "name": "Entrust",
+    "pqcReadiness": "committed",
+    "expectedPqcTimeline": "2026-Q2",
+    "contractRenewal": "2027-06-30",
+    "lockInLevel": 7,
+    "products": ["nShield HSM", "PKI-as-a-Service", "Certificate Hub"]
+  },
+  {
+    "id": "vendor-digicert",
+    "name": "DigiCert",
+    "pqcReadiness": "committed",
+    "expectedPqcTimeline": "2026-Q1",
+    "contractRenewal": "2026-12-31",
+    "lockInLevel": 5,
+    "products": ["TLS Certificates", "Trust Lifecycle Manager", "PQC Toolkit"]
+  },
+  {
+    "id": "vendor-aws",
+    "name": "Amazon Web Services",
+    "pqcReadiness": "committed",
+    "expectedPqcTimeline": "2026-Q2",
+    "contractRenewal": "2027-09-01",
+    "lockInLevel": 9,
+    "products": ["CloudHSM", "KMS", "ACM", "S3 Encryption"]
+  },
+  {
+    "id": "vendor-azure",
+    "name": "Microsoft Azure",
+    "pqcReadiness": "committed",
+    "expectedPqcTimeline": "2026-Q3",
+    "contractRenewal": "2027-11-15",
+    "lockInLevel": 9,
+    "products": ["Azure Key Vault", "Managed HSM", "Azure TLS", "Entra ID"]
+  },
+  {
+    "id": "vendor-fis",
+    "name": "FIS Global",
+    "pqcReadiness": "roadmap_published",
+    "expectedPqcTimeline": "2028-Q2",
+    "contractRenewal": "2028-01-31",
+    "lockInLevel": 9,
+    "products": ["Modern Banking Platform", "Payments One", "Card Processing"]
+  },
+  {
+    "id": "vendor-temenos",
+    "name": "Temenos",
+    "pqcReadiness": "no_plan",
+    "contractRenewal": "2027-04-30",
+    "lockInLevel": 10,
+    "products": ["Transact (T24)", "Infinity", "Payments Hub"]
+  },
+  {
+    "id": "vendor-salesforce",
+    "name": "Salesforce",
+    "pqcReadiness": "roadmap_published",
+    "expectedPqcTimeline": "2028-Q1",
+    "contractRenewal": "2027-02-28",
+    "lockInLevel": 7,
+    "products": ["Financial Services Cloud", "Shield Platform Encryption", "MuleSoft"]
+  },
+  {
+    "id": "vendor-cloudflare",
+    "name": "Cloudflare",
+    "pqcReadiness": "committed",
+    "expectedPqcTimeline": "2025-Q4",
+    "contractRenewal": "2026-08-15",
+    "lockInLevel": 4,
+    "products": ["CDN", "TLS Termination", "WAF", "Zero Trust"]
+  },
+  {
+    "id": "vendor-akamai",
+    "name": "Akamai",
+    "pqcReadiness": "roadmap_published",
+    "expectedPqcTimeline": "2027-Q3",
+    "contractRenewal": "2027-05-31",
+    "lockInLevel": 5,
+    "products": ["CDN", "Edge DNS", "App & API Protector", "Guardicore"]
+  },
+  {
+    "id": "vendor-ncr",
+    "name": "NCR Voyix",
+    "pqcReadiness": "unknown",
+    "contractRenewal": "2027-12-31",
+    "lockInLevel": 7,
+    "products": ["ATM Software", "Self-Service Banking", "Branch Transformation"]
+  },
+  {
+    "id": "vendor-diebold",
+    "name": "Diebold Nixdorf",
+    "pqcReadiness": "unknown",
+    "contractRenewal": "2028-06-30",
+    "lockInLevel": 7,
+    "products": ["DN Series ATMs", "Vynamic Software", "ATM Management"]
+  },
+  {
+    "id": "vendor-visa",
+    "name": "Visa",
+    "pqcReadiness": "committed",
+    "expectedPqcTimeline": "2027-Q1",
+    "contractRenewal": "2029-01-01",
+    "lockInLevel": 10,
+    "products": ["VisaNet", "Visa Token Service", "CyberSource"]
+  },
+  {
+    "id": "vendor-mastercard",
+    "name": "Mastercard",
+    "pqcReadiness": "committed",
+    "expectedPqcTimeline": "2027-Q2",
+    "contractRenewal": "2029-01-01",
+    "lockInLevel": 10,
+    "products": ["Banknet", "MDES Tokenization", "Gateway Services"]
+  },
+  {
+    "id": "vendor-swift",
+    "name": "SWIFT",
+    "pqcReadiness": "roadmap_published",
+    "expectedPqcTimeline": "2028-Q4",
+    "contractRenewal": "2027-12-31",
+    "lockInLevel": 10,
+    "products": ["SWIFTNet", "Alliance Lite2", "gpi", "Transaction Manager"]
+  },
+  {
+    "id": "vendor-bloomberg",
+    "name": "Bloomberg",
+    "pqcReadiness": "unknown",
+    "contractRenewal": "2027-03-31",
+    "lockInLevel": 8,
+    "products": ["Bloomberg Terminal", "B-PIPE Market Data", "SSEOMS"]
+  },
+  {
+    "id": "vendor-murex",
+    "name": "Murex",
+    "pqcReadiness": "no_plan",
+    "contractRenewal": "2028-09-30",
+    "lockInLevel": 9,
+    "products": ["MX.3 Platform", "Treasury Management", "Risk Analytics"]
+  },
+  {
+    "id": "vendor-featurespace",
+    "name": "Featurespace",
+    "pqcReadiness": "unknown",
+    "contractRenewal": "2027-07-31",
+    "lockInLevel": 5,
+    "products": ["ARIC Risk Hub", "Adaptive Behavioral Analytics"]
+  },
+  {
+    "id": "vendor-fico",
+    "name": "FICO",
+    "pqcReadiness": "unknown",
+    "contractRenewal": "2027-10-31",
+    "lockInLevel": 6,
+    "products": ["FICO Score", "Falcon Fraud Manager", "Decision Management"]
+  },
+  {
+    "id": "vendor-jumio",
+    "name": "Jumio",
+    "pqcReadiness": "unknown",
+    "contractRenewal": "2026-11-30",
+    "lockInLevel": 3,
+    "products": ["KYC Platform", "Identity Verification", "AML Screening"]
+  },
+  {
+    "id": "vendor-twilio",
+    "name": "Twilio (SendGrid)",
+    "pqcReadiness": "roadmap_published",
+    "expectedPqcTimeline": "2028-Q1",
+    "contractRenewal": "2026-09-30",
+    "lockInLevel": 4,
+    "products": ["SendGrid Email", "Twilio Verify", "Messaging API"]
+  },
+  {
+    "id": "vendor-box",
+    "name": "Box",
+    "pqcReadiness": "unknown",
+    "contractRenewal": "2027-01-31",
+    "lockInLevel": 4,
+    "products": ["Box Drive", "Box Shield", "Box KeySafe"]
+  },
+  {
+    "id": "vendor-rsa-archer",
+    "name": "RSA (Archer)",
+    "pqcReadiness": "roadmap_published",
+    "expectedPqcTimeline": "2027-Q4",
+    "contractRenewal": "2027-08-31",
+    "lockInLevel": 6,
+    "products": ["Archer GRC Platform", "SecurID", "Risk Management"]
+  },
+  {
+    "id": "vendor-gcp",
+    "name": "Google Cloud",
+    "pqcReadiness": "committed",
+    "expectedPqcTimeline": "2026-Q2",
+    "contractRenewal": "2027-10-01",
+    "lockInLevel": 8,
+    "products": ["Cloud KMS", "Certificate Authority Service", "Cloud HSM", "BeyondCorp"]
+  },
+  {
+    "id": "vendor-ibm",
+    "name": "IBM",
+    "pqcReadiness": "committed",
+    "expectedPqcTimeline": "2025-Q4",
+    "contractRenewal": "2028-03-31",
+    "lockInLevel": 8,
+    "products": ["z16 Quantum Safe", "IBM Key Protect", "Guardium", "Quantum Safe Explorer"]
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "id": "threat-hndl",
+    "name": "Harvest Now, Decrypt Later - PII Exfiltration",
+    "shortName": "HNDL PII Exfil",
+    "description": "Adversary captures encrypted customer PII and transaction traffic today, storing terabytes of ciphertext in anticipation of future quantum decryption capability. Once a cryptographically relevant quantum computer is available, all historically captured data—account numbers, SSNs, transaction histories—can be decrypted in bulk. This represents the most immediate quantum threat as it requires no quantum capability today, only storage and patience.",
+    "attackVector": "Passive interception of TLS-encrypted traffic at network boundaries and cloud interconnects, targeting sessions protected by RSA key exchange or ECDH key agreement. Captured ciphertext is archived and later decrypted using Shor's algorithm to recover session keys.",
+    "targetAssetCategories": [
+      "payment_gateway",
+      "mobile_banking_api",
+      "database_encryption",
+      "interbank_messaging"
+    ],
+    "targetPrimitives": [
+      "RSA-2048",
+      "RSA-4096",
+      "ECDH-P256",
+      "ECDH-P384"
+    ],
+    "quantumCapabilityRequired": "early",
+    "estimatedTimelineYear": 2030,
+    "impactType": "confidentiality"
+  },
+  {
+    "id": "threat-atm-forge",
+    "name": "Forged ATM Update Signatures",
+    "shortName": "ATM Signature Forge",
+    "description": "A quantum-capable adversary breaks ECDSA and RSA signing keys used to authenticate ATM firmware and operating system updates. This allows the attacker to craft malicious firmware packages that pass signature verification and are deployed across the entire ATM fleet. Compromised ATMs could skim card data, dispense cash fraudulently, or serve as network pivot points.",
+    "attackVector": "Using Shor's algorithm to derive private signing keys from published ECDSA/RSA public keys embedded in ATM update verification chains. Forged signatures are applied to tampered firmware images which are then distributed through legitimate or intercepted update channels.",
+    "targetAssetCategories": [
+      "atm_network",
+      "code_signing",
+      "hsm"
+    ],
+    "targetPrimitives": [
+      "ECDSA-P256",
+      "RSA-2048"
+    ],
+    "quantumCapabilityRequired": "moderate",
+    "estimatedTimelineYear": 2032,
+    "impactType": "integrity"
+  },
+  {
+    "id": "threat-cert-break",
+    "name": "Broken Certificate Trust - Interbank Auth",
+    "shortName": "Interbank Cert Forgery",
+    "description": "RSA and ECDSA certificates used in SWIFT and interbank mTLS connections are forged by a quantum adversary, enabling impersonation of correspondent banks. Fraudulent wire transfers and settlement instructions can be injected into the interbank network with valid-appearing authentication. This undermines the entire trust model of the global correspondent banking system.",
+    "attackVector": "Shor's algorithm is used to factor RSA moduli or compute ECDSA private keys from certificates published during TLS handshakes. Forged certificates enable man-in-the-middle attacks on mTLS connections between financial institutions, allowing injection of fraudulent SWIFT MT/MX messages.",
+    "targetAssetCategories": [
+      "interbank_messaging",
+      "certificate_pki",
+      "payment_gateway",
+      "core_banking"
+    ],
+    "targetPrimitives": [
+      "RSA-2048",
+      "RSA-4096",
+      "ECDSA-P256"
+    ],
+    "quantumCapabilityRequired": "moderate",
+    "estimatedTimelineYear": 2033,
+    "impactType": "authentication"
+  },
+  {
+    "id": "threat-vendor-delay",
+    "name": "Vendor Dependency Delay Cascade",
+    "shortName": "Vendor PQC Delay",
+    "description": "A critical vendor providing the core banking platform has no published PQC migration roadmap, creating a systemic bottleneck for all dependent systems. Because cryptographic primitives are deeply embedded in the vendor's proprietary stack, the bank cannot independently migrate without vendor cooperation. This delay cascades across payment processing, customer-facing services, and regulatory compliance timelines.",
+    "attackVector": "Not a direct cryptographic attack but an operational risk vector. Vendor lock-in and lack of PQC readiness create a window of vulnerability that grows as quantum capability timelines advance. Dependent systems remain exposed to all quantum attack vectors until the vendor delivers PQC-compatible updates.",
+    "targetAssetCategories": [
+      "vendor_saas",
+      "core_banking",
+      "payment_gateway"
+    ],
+    "targetPrimitives": [
+      "RSA-2048",
+      "RSA-4096",
+      "ECDSA-P256",
+      "ECDSA-P384",
+      "ECDH-P256",
+      "ECDH-P384",
+      "DH-2048",
+      "Ed25519",
+      "X25519"
+    ],
+    "quantumCapabilityRequired": "early",
+    "estimatedTimelineYear": 2028,
+    "impactType": "availability"
+  },
+  {
+    "id": "threat-payment-keys",
+    "name": "Payment Routing Key Exposure",
+    "shortName": "Payment Key Break",
+    "description": "A quantum adversary breaks the key exchange mechanisms protecting card routing infrastructure, enabling real-time interception and modification of in-flight payment transactions. Compromised routing keys allow the attacker to redirect funds, alter transaction amounts, or clone card credentials during authorization flows. This attack targets the highest-value, lowest-latency financial data paths.",
+    "attackVector": "Shor's algorithm is applied to break ECDH and RSA key exchanges protecting card routing sessions between acquirers, processors, and issuers. DH-2048 parameters used in legacy HSM-to-HSM links are also vulnerable. Recovered session keys enable decryption and modification of ISO 8583 and similar payment messages in transit.",
+    "targetAssetCategories": [
+      "card_routing",
+      "payment_gateway",
+      "hsm",
+      "key_management"
+    ],
+    "targetPrimitives": [
+      "ECDH-P256",
+      "RSA-2048",
+      "DH-2048"
+    ],
+    "quantumCapabilityRequired": "advanced",
+    "estimatedTimelineYear": 2035,
+    "impactType": "confidentiality"
+  }
+]
